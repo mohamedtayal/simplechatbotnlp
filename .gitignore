@@ -1,0 +1,22 @@
+# Node / frontend
+CHAT BOT/node_modules/
+CHAT BOT/dist/
+
+# Python / backend
+backend/__pycache__/
+backend/**/*.pyc
+backend/.env
+
+# Logs
+backend/*.log
+CHAT BOT/*.log
+
+# Local tooling
+.playwright-cli/
+.playwright-input.js
+
+# OS files
+desktop.ini
+
+# Archives
+*.zip

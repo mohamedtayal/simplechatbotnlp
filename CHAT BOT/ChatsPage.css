@@ -1,0 +1,158 @@
+/* =====================
+   CHATS PAGE
+   ===================== */
+
+.chats-page {
+  flex: 1;
+  min-height: 100vh;
+  background: #141414;
+  padding: 40px 32px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ── Header ── */
+.chats-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 24px;
+}
+
+.chats-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+.chats-new-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #e8e8e8;
+  color: #111;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  font-family: inherit;
+}
+
+.chats-new-btn:hover {
+  background: #fff;
+  transform: scale(1.03);
+}
+
+/* ── Search Bar ── */
+.chats-search-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 16px;
+}
+
+.chats-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.chats-search-input {
+  width: 100%;
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 11px 16px 11px 38px;
+  font-size: 14px;
+  color: #ddd;
+  outline: none;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.chats-search-input::placeholder {
+  color: #555;
+}
+
+.chats-search-input:focus {
+  border-color: #444;
+}
+
+/* ── Subheader ── */
+.chats-subheader {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* ── Chat List ── */
+.chats-list-card {
+  width: 100%;
+  max-width: 600px;
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.chat-list-item {
+  padding: 14px 20px;
+  border-bottom: 1px solid #272727;
+  cursor: pointer;
+  transition: background 0.15s;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.chat-list-item:last-child {
+  border-bottom: none;
+}
+
+.chat-list-item:hover {
+  background: #252525;
+}
+
+.chat-list-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e0e0e0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-list-item-sub {
+  font-size: 12px;
+  color: #555;
+}
+
+/* ── Empty State ── */
+.chats-empty {
+  width: 100%;
+  max-width: 600px;
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+  padding: 48px 20px;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+}
