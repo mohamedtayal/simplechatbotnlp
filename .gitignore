@@ -6,6 +6,8 @@ CHAT BOT/dist/
 backend/__pycache__/
 backend/**/*.pyc
 backend/.env
+Project/**/__pycache__/
+Project/**/*.pyc
 
 # Logs
 backend/*.log
